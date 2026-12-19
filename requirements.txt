@@ -1,0 +1,6 @@
+opencv-python>=4.8
+numpy>=1.24
+streamlit>=1.52
+# for running the tests only:
+pytest>=7.0
+scikit-image>=0.21
